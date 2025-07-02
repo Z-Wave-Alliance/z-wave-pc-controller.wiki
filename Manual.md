@@ -1071,9 +1071,11 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
-its name) located in the directory ‘C:\DevKit_X_YY\SDK\ProductPlus\Bin\
-SerialAPI_Controller_Static\’
+its name) located in the directory
 
+```
+C:\DevKit_X_YY\SDK\ProductPlus\Bin\SerialAPI_Controller_Static\
+```
 Finally, connect the Z-Wave device to the COM or WSTK Virtual COM port on the PC.
 
 UZB is the Z-Wave USB Adapter. It is a USB-based Static Controller.
@@ -1136,9 +1138,9 @@ Z-Wave PC based Controller v5 User Guide
 
 The Z-Wave PC Controller application's Main menu view consists of the following items:
 
-
-
-
+ TODO
+ TODO
+ TODO
 
 Title bar
 Content view (current view depends on selected button on Main menu view)
@@ -1433,7 +1435,7 @@ All changes made on this view are applied after clicking the “OK” or “Appl
 
 Group “Security parameters overrides” allows changing encryption parameters:
 
-
+ TODO
 
 Test Span replaces the current SPAN with a specified value during data encryption.
 
@@ -1449,13 +1451,13 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
-
+ TODO
 
-
+ TODO
 
-
+ TODO
 
-
+ TODO
 
 Test Sender Entropy Input S2 replaces the sender Entropy Input with a specified value during
 data encryption.
@@ -1475,22 +1477,22 @@ Test Frame types:
 
 Figure 8. Security Message Overrides
 
- InjectCommand
- KEXGet
- KEXReport
- KEXSet
- PublicKeyReportB – joining node’s Public Key Report frame
- PublicKeyReportA – including controller’s Public Key Report frame
- KEXSetEcho
- KEXReportEcho
- NetworkKeyGet_S0
- NetworkKeyReport_S0
- NetworkKeyVerify_S0
- NetworkKeyGet_S2Unauthenticated
- NetworkKeyReport_S2 Unauthenticated
- NetworkKeyVerify_S2 Unauthenticated
- NetworkKeyGet_S2 Authenticated
- NetworkKeyReport_S2 Authenticated
+ TODO InjectCommand
+ TODO KEXGet
+ TODO KEXReport
+ TODO KEXSet
+ TODO PublicKeyReportB – joining node’s Public Key Report frame
+ TODO PublicKeyReportA – including controller’s Public Key Report frame
+ TODO KEXSetEcho
+ TODO KEXReportEcho
+ TODO NetworkKeyGet_S0
+ TODO NetworkKeyReport_S0
+ TODO NetworkKeyVerify_S0
+ TODO NetworkKeyGet_S2Unauthenticated
+ TODO NetworkKeyReport_S2 Unauthenticated
+ TODO NetworkKeyVerify_S2 Unauthenticated
+ TODO NetworkKeyGet_S2 Authenticated
+ TODO NetworkKeyReport_S2 Authenticated
 
 silabs.com | Building a more connected world.
 
@@ -1502,23 +1504,23 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
- NetworkKeyVerify_S2 Authenticated
- NetworkKeyGet_S2Access
- NetworkKeyReport_S2 Access
- NetworkKeyVerify_S2 Access
- TransferEndA_S0 – including controller
- TransferEndA_S2Unauthenticated– including controller
- TransferEndA_S2Authenticated – including controller
- TransferEndA_S2 Access – including controller
- TransferEndB – joining node
- NonceGet
- NonceReport
- MessageEncapsulation
- CommandsSupportedReport
- InclusionInitiate1
- InclusionInitiate2
- InclusionComplete1
- InclusionComplete2
+ TODO NetworkKeyVerify_S2 Authenticated
+ TODO NetworkKeyGet_S2Access
+ TODO NetworkKeyReport_S2 Access
+ TODO NetworkKeyVerify_S2 Access
+ TODO TransferEndA_S0 – including controller
+ TODO TransferEndA_S2Unauthenticated– including controller
+ TODO TransferEndA_S2Authenticated – including controller
+ TODO TransferEndA_S2 Access – including controller
+ TODO TransferEndB – joining node
+ TODO NonceGet
+ TODO NonceReport
+ TODO MessageEncapsulation
+ TODO CommandsSupportedReport
+ TODO InclusionInitiate1
+ TODO InclusionInitiate2
+ TODO InclusionComplete1
+ TODO InclusionComplete2
 
 The Group “Extension overrides” table allows users to set custom extensions for any S2 Message
 encapsulation. Message type filters are as follows: “SinglecastAll”, “SinglecastWithSPAN”,
@@ -1552,37 +1554,37 @@ Content View
 
 The Content View consists of command buttons and one Information item:
 
- Network Management
-
+ TODO Network Management
+ TODO
 Command Classes
-
+ TODO
 Encrypt/Decrypt
-
+ TODO
 ERTT
-
+ TODO
 Polling
-
+ TODO
 Transmit Settings
- Network Statistics
-
+ TODO Network Statistics
+ TODO
 Setup Route
-
+ TODO
 Topology Map
-
+ TODO
 Associations
-
+ TODO
 IMA Network
-
+ TODO
 Firmware Update (OTA)
-
+ TODO
 Firmware Update (OTW)
-
+ TODO
 Backup/Restore (NVM)
-
+ TODO
 Configuration Parameters
-
+ TODO
 Smart Start
-
+ TODO
 Set Controller Node Information (active when the controller is selected and active)
 
 Figure 10. Content View
@@ -1690,8 +1692,8 @@ Figure 18. Nodes View
 
 Used for view and selecting Nodes, contains next columns:
 
-
-
+ TODO
+ TODO
 
 ID – shows the node numbers of all nodes in the network
 Type – device type - shows description of the type of every node in the network
@@ -1706,10 +1708,10 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
-
-
-
-
+ TODO
+ TODO
+ TODO
+ TODO
 
 Sch – security scheme granted
 LR – long range capability
@@ -2062,8 +2064,8 @@ The Network Role Option section has controls to assign the role of the SC in the
 
 SIS – Static Update Controller with ID server
 
-
- None
+ TODO
+ TODO None
 
 silabs.com | Building a more connected world.
 
@@ -2455,9 +2457,9 @@ Opens the MPAN settings dialog.
 The Select Command view used to show and select all available commands with information about a
 selected node. This consist of the following:
 
-
+ TODO
 
-
+ TODO
 
 List of Command classes and commands (on the left)
 
@@ -2796,8 +2798,8 @@ The Topology Map view consists of:
 
 The Graphical topology scheme itself
 
-
- Node Type Colors section
+ TODO
+ TODO Node Type Colors section
 
 silabs.com | Building a more connected world.
 
@@ -3077,8 +3079,8 @@ Z-Wave PC based Controller v5 User Guide
 
 Firmware Update View consists of the following items:
 
- Nodes and Node Info views (on the left)
-
+ TODO Nodes and Node Info views (on the left)
+ TODO
 
 Firmware configuration view (in the middle)
 
@@ -3511,10 +3513,10 @@ controller command class, set up unsolicited destination. For more information, 
 
 The SC can be configured to one of the following controller types:
 
-
-
-
-
+ TODO
+ TODO
+ TODO
+ TODO
 
 Primary SC
 Secondary SC
@@ -4724,8 +4726,8 @@ extensions of S2 messages.
 
 Message type allows filtering which extensions will be changed within the S2 message encapsulation
 frame:
-
-
+ TODO
+ TODO
 
 Type “Singlecast All” means all S2 message encapsulation singlecast frames.
 Type “Singlecast with SPAN” means all S2 message encapsulation singlecast frames containing
@@ -4738,31 +4740,31 @@ Type “Singlecast with MOS” means all S2 message encapsulation singlecast fra
 MOS extension.
 Type “Multicast All” means all S2 message encapsulation multicast frames.
 
-
+ TODO
 
-
+ TODO
 
-
+ TODO
 
-
+ TODO
 
 Extension type allows selecting a specific extension to add to the filtered S2 message encapsulation
 frame:
 
-
+ TODO
 SPAN
- MPAN
- MGRP (MPAN Group)
-
+ TODO MPAN
+ TODO MGRP (MPAN Group)
+ TODO
 Test (value=FF)
 
 Applied Action value enables applying a set test extension to the next message encapsulation and
 contains next:
 
-
-
+ TODO
+ TODO
 
-
+ TODO
 
 “Add” add predefined extension, even if extension was not added by application.
 “Add or Modify” remove extension filtered by extension type if it was added by the application,
@@ -4780,7 +4782,7 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
-
+ TODO
 
 “Delete” remove extensions which are matches to filter item if it was added by application.
 
@@ -4793,12 +4795,12 @@ parameter override is not active, the PC Controller will use valid specific exte
 
 Extension parameters
 
-
-
+ TODO
+ TODO
 
-
+ TODO
 
-
+ TODO
 
 “Is Encrypted” option allows overriding the selected extension encryption.
 “More to follow” option allows changing “more to follow” parameter of the selected extension
@@ -4884,7 +4886,7 @@ Low Power – check this box to use low power RF transmission.
 TX Control – an optional group of controls which is active only if SerialAPI reports support for (#define
 FUNC_ID_SERIAL_API_TEST 0x95):
 
-
+ TODO
 
 TX is Controlled by the module – If ticked, ZW_Test is used instead of SendData, and the
 module is informed to send the specified command the defined amount of times. If checked,
@@ -4918,11 +4920,11 @@ FER = (Errors/Packets transmitted) * 100 (%)
 
 Node list grid displays information about the nodes which ERTT communicates with:
 
- Node ID
+ TODO Node ID
 
- Device type
+ TODO Device type
 
-
+ TODO
 
 Status – current transmit completion status for the node. 0 stands for
 TRANSMIT_COMPLETE_OK.
@@ -4937,7 +4939,7 @@ Z-Wave PC based Controller v5 User Guide
 
 2022-12-07
 
-
+ TODO
 
 Errors – the total number of errors (all transmit completion statuses different from
 TRANSMIT_COMPLETE_OK).
@@ -5051,18 +5053,18 @@ Fill all fields in the S2 Encrypt/Decrypt tab
 
 Figure 67. S2 Message Encapsulation Frame
 
- Home ID = EC 2E CF D0.
-
-
-
+ TODO Home ID = EC 2E CF D0.
+ TODO
+ TODO
+ TODO
 
 Sender ID = 04.
 Receiver ID = 01.
 Sequence Number = 6D (look in the frame details of the selected S2 Message Encapsulation
 frame).
 
- Generations = 1 (first frame after S2 synchronization, you may specify range 1...N).
-
+ TODO Generations = 1 (first frame after S2 synchronization, you may specify range 1...N).
+ TODO
 
 Receiver Nonce = 45 D7 23 53 64 1E 5D 76 76 92 29 AF F4 65 B0 CD (look Nonce Report frame
 from receiver to source which was used for S2 synchronization).
@@ -5076,12 +5078,12 @@ Encrypted message - 9F 03 6D 01 12 41 73 35 2F 2C 32 B0 3E 93 84 EC 37 C7 85 1C 
 52 12 38 43 76 3F A4 13 0B 68 DD 9E (look in the hex data of the selected frame, starting from
 9F 03 to end of frame without checksum bytes. Selected frame has 2 bytes checksum).
 
-
+ TODO
 
-
+ TODO
 
-
-
+ TODO
+ TODO
 
 Figure 68. S2 Message Encapsulation Frame Hex Data
 
@@ -5312,13 +5314,13 @@ The Network Statistics counters are cleared either on module startup or by calli
 
 Data description:
 
-
-
-
+ TODO
+ TODO
+ TODO
 
-
-
-
+ TODO
+ TODO
+ TODO
 
 Tx Frames – Transmitted frames including retries and ACKs
 Rx Frames – Received frames (no errors)
@@ -5478,6 +5480,7 @@ ReadHeader $binStream
 "CONTENT:"
 ""
 
+```
 while (!($done))
 {
     if($binStream.BaseStream.Position -lt $binStream.BaseStream.Length)
@@ -5494,6 +5497,7 @@ else
 
 $binStream.Close()
 $stream.Close()
+```
 
 silabs.com | Building a more connected world.
 
