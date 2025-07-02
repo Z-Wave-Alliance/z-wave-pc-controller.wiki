@@ -8,6 +8,7 @@
 url?=https://www.silabs.com/documents/public/user-guides/INS13114.pdf
 src=$(shell basename -- "${url}")
 all=${src:=.md}
+all+=Manual.pdf
 
 help:
 	@echo "Usage: make setup all"
@@ -24,3 +25,6 @@ ${src}:
 
 %.pdf.md: %.pdf
 	markitdown "$<" > "$@"
+
+%.pdf: %.md
+	pandoc -t pdf $< > $@
