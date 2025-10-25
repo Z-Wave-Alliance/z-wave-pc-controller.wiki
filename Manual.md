@@ -14,8 +14,8 @@
 | **SUC** | Static Update Controller |
 | **SIS** | SUC ID Server |
 | **ERTT** | Enhanced Reliability Test Tool |
-| **DSK** | Device-Specific Key |    
-| **LR** | Long Range | 
+| **DSK** | Device-Specific Key |
+| **LR** | Long Range |
 | **RF** | Radio Frequency |
 | **PTI** | Packet Trace Interface |
 | **WSTK** | Wireless Starter Kit |
@@ -32,17 +32,16 @@ The audience is Z-Wave partners and Silicon Labs. It is assumed that the Z-Wave 
 
 ### 1.3 Implementation
 
-The Z-Wave PC-based Controller application requires the .NET Framework 4.8 or higher. 
+The Z-Wave PC-based Controller application requires the .NET Framework 4.8 or higher.
 
 ## 2 THE Z-WAVE PC-BASED CONTROLLER
 
 The Z-Wave PC-based Controller is an application designed for the Windows platform that can communicate with Z-Wave nodes like switches and sensors through a Static Controller (SC).
 
-<p align="center">
-  <img src="images/images-001.png" width="75%"><br>
-  <em>Figure 1. PC with a Z-Wave Module Connected
-</em>
-</p>
+![
+Figure 1. PC with a Z-Wave Module Connected
+](images/images-001.png
+){ width=75%,align=center }
 
 ### 2.1 Check the Prerequisites
 
@@ -97,11 +96,16 @@ The Z-Wave PC Controller application's Main menu view consists of the following 
 * Content view (current view depends on selected button on Main menu view)
 * Log bar
 
-<p align="center">
-  <img src="images/images-002-1.png" width="75%"><br>
-  <img src="images/images-002-2.png" width="75%"><br>
-  <em>Figure 2. Main Menu View</em>
-</p>
+![
+Figure 2.1 Main Menu View
+](images/images-002-1.png
+){ width=75%,align=center }
+
+![
+Figure 2.2 Main Menu View
+](images/images-002-2.png
+){ width=75%,align=center }
+
 
 The availability of a menu item depends on the library type of connected device.
 
@@ -113,12 +117,13 @@ The Title bar is located on top of the Main Menu View. It is accessible from any
 
 Pressing on the Settings button opens a new window in which a controller device can be selected. Additionally, users can set up trace capture settings in this window.
 
-<p align="center">
-  <img src="images/images-003.png" width="75%"><br>
-  <em>Figure 3. Settings View</em>
-</p>
+![
+Figure 3. Settings View
+](images/images-003.png
+){ width=75%,align=center }
 
 Table 1. Settings View Items
+
 | Menu item | Description |
 |------------|--------------|
 | **Detect** | Detects library type for available devices. |
@@ -137,17 +142,16 @@ Table 1. Settings View Items
 
 Pressing the “Commands Queue” button shows the queue commands for nodes in the new window. Each node has its own group.
 
-<p align="center">
-  <img src="images/images-004.png" width="75%"><br>
-  <em>Figure 4. Commands Queue View
-</em>
-</p>
+![
+Figure 4. Commands Queue View
+](images/images-004.png
+){ width=75%,align=center }
 
 Table 2. Commands Queue View Items
 
 | Menu item | Description |
 |---|---|
-| **Delete** | Deletes selected command from queue. | 
+| **Delete** | Deletes selected command from queue. |
 | **Clear** | Clears queue. |
 
 ##### 3.1.1.3 Send Data Settings
@@ -161,6 +165,7 @@ Opens view with Send Data options for easy navigation and setup data from any ot
 </p>
 
 Table 3. Send Data Settings Items
+
 | Menu item | Description |
 |------------|--------------|
 | **Delay ‘Wake Up No More Information’** | Sets additional delay in ms to respond with Wake Up No More after releasing commands queue for non-listening receiver. |
@@ -187,6 +192,7 @@ Disabled for the Serial API End Device and controlled by the device.
 </p>
 
 Table 4. Security Test Settings View Items
+
 | Menu item | Description |
 |------------|--------------|
 | **Save** | Saves the current Security S2 test schema to file. |
@@ -349,9 +355,10 @@ Pressing the Show Log button opens a new window with brief information about the
 </p>
 
 Table 5. Log View Items
+
 | Menu item | Description |
 |---|---|
-| **Clear** | Clears log items. | 
+| **Clear** | Clears log items. |
 | **Auto Scroll** | Enables auto scroll. |
 
 ### 3.2 Network Management View
@@ -442,6 +449,7 @@ Additional buttons for the Bridge Controller:
 </p>
 
 Table 6. Node Actions View Items
+
 | Menu item | Description |
 |------------|--------------|
 | **Add** | Start inclusion mode with default settings. |
@@ -517,6 +525,7 @@ Additional button for the Bridge Controller:
 </p>
 
 Table 7. Select Learn Mode View Items
+
 | Menu item | Description |
 |------------|--------------|
 | **Classic** | Activates Learn mode with Classic mode option. |
@@ -529,7 +538,8 @@ Table 7. Select Learn Mode View Items
 The Controller view has the following actions:
 
 Table 8. Controller Actions View Items
-| Menu item                  | Description               
+
+| Menu item                  | Description
 |-----------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Learn Mode (Start Learn Mode)** | Starts classic learn mode for the controller if it is needed to include it in another controller’s network.                                         |
 | **Select Learn Mode**       | Opens Select Learn Mode dialog.                                                                                                                        |
@@ -572,6 +582,7 @@ Call from the Controller View by clicking on “MPAN Table” button opens a new
 </p>
 
 Table 10. MPAN View Items
+
 | Buttons       | Description                                                                                                                                                   |
 |----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **Load MPANs** | Retrieves current state of MPAN table of PC Controller.                                                                                                      |
@@ -589,7 +600,9 @@ Call from the Controller View by clicking on ‘Unsolicited Destination’ butto
   <em>Figure 31. Unsolicited Destination View
 </em>
 </p>
+
 Table 11. Unsolicited View Items
+
 | Button                     | Description                                                                                                      |
 |-----------------------------|------------------------------------------------------------------------------------------------------------------|
 | **Start/Stop**              | Set current unsolicited destination state.                                                                      |
@@ -610,6 +623,7 @@ The Associations view has a Nodes List View, Node Information View, and Associat
 </p>
 
 Table 12. Association View Items
+
 | Menu item          | Description                                                                                                                                |
 |---------------------|--------------------------------------------------------------------------------------------------------------------------------------------|
 | **Create**          | Creates an association between selected nodes.                                                                                             |
@@ -645,6 +659,7 @@ Command Classes View consists of the following items:
 6) Security commands references (disabled for Serial API End Devices)
 
 Table 13. Send Data View Items
+
 | Item                     | Description                                                                                                                                                                                                                     |
 |---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **CRC16**                 | Wraps the selected command with a CRC16 command.                                                                                                                                        |
@@ -703,6 +718,7 @@ The **Predefined Commands Manager** is an additional tool view to create, edit a
 </p>
 
 Table 15.Predefined Commands View Items
+
 | Item | Description |
 |------|--------------|
 | **New** | Add a new group with name from the “Name” field |
@@ -737,6 +753,7 @@ Setups in the top of the view are change modes for assigning a route.
 Source Node list(left) and Destination Node list(right) show lists of source and destination nodes in a routed network, respectively.
 
 Table 16. Setup Route View Items
+
 | Item | Description |
 |------|--------------|
 | **Return Route** | Enables ‘Return Route’ mode. |
@@ -788,6 +805,7 @@ Polling View allows enabling polling for all available nodes in the network.
 </p>
 
 Table 18. Polling View Items
+
 | Item | Description |
 |------|--------------|
 | **Start button** | Runs the Polling for all nodes in the list. |
@@ -810,6 +828,7 @@ The Topology Map view consists of:
 * Node Type Colors section
 
 Table 19. Topology Map View Items
+
 | Item | Description |
 |------|--------------|
 | **Graphical topology scheme** | Graphically represents the network scheme, showing the nodes of all types differentiated through colorization, and the link statuses between the Installer controller and end device nodes. |
@@ -896,6 +915,7 @@ Table 22. IMA Nodes View Items
 </p>
 
 Table 23. Encrypt/Decrypt S0 View Items
+
 | Item | Description |
 |------|--------------|
 | **Use Current** | Inserts the current network key to a field from the security scheme. |
@@ -911,6 +931,7 @@ Table 23. Encrypt/Decrypt S0 View Items
 </p>
 
 Table 24. Encrypt/Decrypt S2 View Items
+
 | Item | Description |
 |------|--------------|
 | **Decrypt** | Decrypts the message set in the Encrypted message with parameters from input fields. |
@@ -931,6 +952,7 @@ Firmware Update View consists of the following items:
 * Firmware configuration view (in the middle)
 
 Table 25. Firmware Update OTA View Items
+
 | Item | Description |
 |------|--------------|
 | **Get** | Gets the information about the current firmware of a selected node. |
@@ -963,6 +985,7 @@ Table 25. Firmware Update OTA View Items
 </p>
 
 Table 26. NVM Backup/Restore View Items
+
 | Item | Description |
 |------|--------------|
 | **… (Save As)** | Selects a destination file to save data. |
@@ -981,6 +1004,7 @@ Table 26. NVM Backup/Restore View Items
 </p>
 
 Table 27. Configuration Parameters View Items
+
 | Item | Description |
 |------|--------------|
 | **Get List** | Gets list of configuration parameters for a selected controller. |
@@ -1003,6 +1027,7 @@ Table 27. Configuration Parameters View Items
 </p>
 
 Table 28. Smart Start View Items
+
 | Item | Description |
 |------|--------------|
 | **Refresh List** | Reloads the provisioning list. |
@@ -1036,6 +1061,7 @@ The “Scan DSK” dialogue gives the opportunity to enter new DSK values from r
 </p>
 
 Table 29. Set Node Info View Items
+
 | Item | Description |
 |------|--------------|
 | **Command Classes list** | Select supported command classes for connected device, bold fold highlights supported/controlled classes by application. |
@@ -1060,6 +1086,7 @@ Table 29. Set Node Info View Items
 </p>
 
 Table 30. Transmit Settings View Items
+
 | Item | Description |
 |------|--------------|
 | **Set ‘Tx Power Level’** | Configure of default Tx Power level settings in Deci dBm in range from -100 to +130, where value 100 equal to 10 dBm, and values greater than 100 are for test purposes. |
@@ -1080,6 +1107,7 @@ Displays and clears Tx Timers and collected statistics by Z-Wave protocol.
 </p>
 
 Table 31. Network Statistics View Items
+
 | Item | Description |
 |------|--------------|
 | **Clear ‘Network Stats’** | Calls function to clear current Network Statistics collected by ZWave protocol |
@@ -1140,6 +1168,7 @@ It is possible to set the Network Role Option by clicking Set as SIS command.
 The table below shows which functionality is available for the PC-based SC depending on the configuration on the controller.
 
 Table 32. Overview of the Static Controller Properties
+
 ### Table 32. Overview of the Static Controller Properties
 
 | Category | Command | Primary | Inclusion | SIS | Secondary | End Device |
@@ -1868,7 +1897,7 @@ Enable PTI Zniffer functionality is possible using ‘Set Radio PTI’, checkbox
 
 ### 4.19 Network Statistics
 
-The button ‘Get’ in Network Stats section retrieves the current Network Statistics as collected by the Z- Wave protocol. The Z-Wave protocol will continuously update any Network Statistics counter until it reaches 65535, which then indicates that the specific counter has reached 65535 or more occurrences. 
+The button ‘Get’ in Network Stats section retrieves the current Network Statistics as collected by the Z- Wave protocol. The Z-Wave protocol will continuously update any Network Statistics counter until it reaches 65535, which then indicates that the specific counter has reached 65535 or more occurrences.
 
 The Network Statistics counters are cleared either on module startup or by calling ‘Clear’.
 

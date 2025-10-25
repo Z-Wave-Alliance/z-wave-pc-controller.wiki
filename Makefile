@@ -10,12 +10,20 @@ src=$(shell basename -- "${url}")
 all=${src:=.md}
 all+=Manual.pdf
 
+debian_packages?=pipx pandoc texlive-latex-recommended git sudo
+sudo?=sudo
+
 help:
 	@echo "Usage: make setup all"
 
 setup:
 	which pipx
 	pipx install 'git+https://github.com/microsoft/markitdown.git@v0.1.2#subdirectory=packages/markitdown'
+
+
+setup/debian: /etc/debian_version
+	${sudo} apt-get install -y ${debian_packages}
+
 
 all: ${all}
 
@@ -27,4 +35,4 @@ ${src}:
 	markitdown "$<" > "$@"
 
 %.pdf: %.md
-	pandoc -t pdf $< > $@
+	pandoc -f markdown-implicit_figures -t pdf $< > $@
