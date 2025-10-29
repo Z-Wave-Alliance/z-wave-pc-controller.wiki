@@ -41,7 +41,7 @@ The Z-Wave PC-based Controller is an application designed for the Windows platfo
 ![
 Figure 1. PC with a Z-Wave Module Connected
 ](images/images-001.png
-){ width=75%,align=center }
+)
 
 ### 2.1 Check the Prerequisites
 
@@ -99,12 +99,12 @@ The Z-Wave PC Controller application's Main menu view consists of the following 
 ![
 Figure 2.1 Main Menu View
 ](images/images-002-1.png
-){ width=75%,align=center }
+)
 
 ![
 Figure 2.2 Main Menu View
 ](images/images-002-2.png
-){ width=75%,align=center }
+)
 
 
 The availability of a menu item depends on the library type of connected device.
@@ -120,7 +120,7 @@ Pressing on the Settings button opens a new window in which a controller device 
 ![
 Figure 3. Settings View
 ](images/images-003.png
-){ width=75%,align=center }
+)
 
 Table 1. Settings View Items
 
@@ -145,7 +145,7 @@ Pressing the “Commands Queue” button shows the queue commands for nodes in t
 ![
 Figure 4. Commands Queue View
 ](images/images-004.png
-){ width=75%,align=center }
+)
 
 Table 2. Commands Queue View Items
 
@@ -159,7 +159,7 @@ Table 2. Commands Queue View Items
 Opens view with Send Data options for easy navigation and setup data from any other view
 
 <p align="center">
-  <img src="images/images-005.png" width="75%"><br>
+  <img src="images/images-005.png"><br>
   <em>Figure 5. Send Data Settings
 </em>
 </p>
@@ -186,7 +186,7 @@ Pressing on the Security Test Schema button opens a new window Security Settings
 Disabled for the Serial API End Device and controlled by the device.
 
 <p align="center">
-  <img src="images/images-006.png" width="75%"><br>
+  <img src="images/images-006.png"><br>
   <em>Figure 6. Security Test Settings
 </em>
 </p>
@@ -230,7 +230,7 @@ Group “Security parameters overrides” allows changing encryption parameters:
 Test Span replaces the current SPAN with a specified value during data encryption.
 
 <p align="center">
-  <img src="images/images-007.png" width="75%"><br>
+  <img src="images/images-007.png"><br>
   <em>Figure 7. Security Parameter Overrides
 </em>
 </p>
@@ -245,7 +245,7 @@ Group “Message overrides” contains a set of test frames with properties: “
 Test Frame types:
 
 <p align="center">
-  <img src="images/images-008.png" width="75%"><br>
+  <img src="images/images-008.png"><br>
   <em>Figure 8. Security Message Overrides
 </em>
 </p>
@@ -288,7 +288,7 @@ The Group “Extension overrides” table allows users to set custom extensions 
 parameter value is activated.
 
 <p align="center">
-  <img src="images/images-009.png" width="75%"><br>
+  <img src="images/images-009.png"><br>
   <em>Figure 9. Security Extension Overrides
 </em>
 </p>
@@ -318,20 +318,20 @@ The Content View consists of command buttons and one Information item:
  * Set Controller Node Information (active when the controller is selected and active)
 
 <p align="center">
-  <img src="images/images-010.png" width="75%"><br>
+  <img src="images/images-010.png"><br>
   <em>Figure 10. Content View
 </em>
 </p>
 
 
 <p align="center">
-  <img src="images/images-011.png" width="75%"><br>
+  <img src="images/images-011.png"><br>
   <em>Figure 11. Content View with Z/IP Controller Connected
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-012.png" width="75%"><br>
+  <img src="images/images-012.png"><br>
   <em>Figure 12. Content View with Serial API End Device Connected
 </em>
 </p>
@@ -343,13 +343,13 @@ The Log bar contains information about the last action and a Show Log button.
 Pressing the Show Log button opens a new window with brief information about the action and its time.
 
 <p align="center">
-  <img src="images/images-013.png" width="75%"><br>
+  <img src="images/images-013.png"><br>
   <em>Figure 13. Log Bar View
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-014.png" width="75%"><br>
+  <img src="images/images-014.png"><br>
   <em>Figure 14. Log Window View
 </em>
 </p>
@@ -368,20 +368,20 @@ The Network Management View contains Node List and Node information for the sele
 If checked, the ‘Floating View’ checkbox Network Management View will be shown in the other window.
 
 <p align="center">
-  <img src="images/images-015.png" width="75%"><br>
+  <img src="images/images-015.png"><br>
   <em>Figure 15. Network Management View
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-016.png" width="75%"><br>
+  <img src="images/images-016.png"><br>
   <em>Figure 16. Network Management View with Z/IP Controller Connected
 </em>
 </p>
 
 
 <p align="center">
-  <img src="images/images-017.png" width="75%"><br>
+  <img src="images/images-017.png"><br>
   <em>Figure 17. Network Management View with Serial API End Device Connected
 </em>
 </p>
@@ -389,7 +389,7 @@ If checked, the ‘Floating View’ checkbox Network Management View will be sho
 #### 3.2.1 Node List View
 
 <p align="center">
-  <img src="images/images-018.png" width="75%"><br>
+  <img src="images/images-018.png"><br>
   <em>Figure 18. Nodes View
 </em>
 </p>
@@ -409,7 +409,7 @@ For Serial API End Node impossible to get the node list from the connected devic
 #### 3.2.2 Node Information View
 
 <p align="center">
-  <img src="images/images-019.png" width="75%"><br>
+  <img src="images/images-019.png"><br>
   <em>Figure 19. Node Information View
 </em>
 </p>
@@ -421,19 +421,19 @@ Navigate to the ‘Command Classes View’ by double clicking on an item from Co
 #### 3.2.3 Nodes Actions View
 
 <p align="center">
-  <img src="images/images-020.png" width="75%"><br>
+  <img src="images/images-020.png"><br>
   <em>Figure 20. Nodes Actions View
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-021.png" width="75%"><br>
+  <img src="images/images-021.png"><br>
   <em>Figure 21. Nodes Actions View when Z/IP Controller Connected
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-022.png" width="75%"><br>
+  <img src="images/images-022.png"><br>
   <em>Figure 22. Nodes Actions View when Serial API End Device Connected
 </em>
 </p>
@@ -443,7 +443,7 @@ This view contains all available actions for a selected node. An action button i
 Additional buttons for the Bridge Controller:
 
 <p align="center">
-  <img src="images/images-023.png" width="75%"><br>
+  <img src="images/images-023.png"><br>
   <em>Figure 23. Bridge Controller Additional Actions
 </em>
 </p>
@@ -481,7 +481,7 @@ Table 6. Node Actions View Items
 Add Node Custom dialog:
 
 <p align="center">
-  <img src="images/images-024.png" width="75%"><br>
+  <img src="images/images-024.png"><br>
   <em>Figure 24. Add Custom
 </em>
 </p>
@@ -491,13 +491,13 @@ Add Node Custom dialog:
 The Controller view includes Network Role Option, Controller Actions, and Controller Information sections. This view is used for operations with controllers.
 
 <p align="center">
-  <img src="images/images-025.png" width="75%"><br>
+  <img src="images/images-025.png"><br>
   <em>Figure 25. Controller View
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-026.png" width="75%"><br>
+  <img src="images/images-026.png"><br>
   <em>Figure 26. Z/IP Controller View
 </em>
 </p>
@@ -505,7 +505,7 @@ The Controller view includes Network Role Option, Controller Actions, and Contro
 Select the Controller learn modes dialog:
 
 <p align="center">
-  <img src="images/images-027.png" width="75%"><br>
+  <img src="images/images-027.png"><br>
   <em>Figure 27. Serial API End Device Controller View
 </em>
 </p>
@@ -513,13 +513,13 @@ Select the Controller learn modes dialog:
 Additional button for the Bridge Controller:
 
 <p align="center">
-  <img src="images/images-028.png" width="75%"><br>
+  <img src="images/images-028.png"><br>
   <em>Figure 28. Select Learn Mode
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-029.png" width="75%"><br>
+  <img src="images/images-029.png"><br>
   <em>Figure 29. Bridge Controller Additional Action
 </em>
 </p>
@@ -576,7 +576,7 @@ Table 9. General Information View Items
 Call from the Controller View by clicking on “MPAN Table” button opens a new window “MPAN Table configurations”. Group ID, Owner ID, MOS state, MPAN, Node IDs list will be listed for each record in the table after pressing “Load MPANs” button.
 
 <p align="center">
-  <img src="images/images-030.png" width="75%"><br>
+  <img src="images/images-030.png"><br>
   <em>Figure 30. MPAN Table Configurations View
 </em>
 </p>
@@ -596,7 +596,7 @@ Table 10. MPAN View Items
 Call from the Controller View by clicking on ‘Unsolicited Destination’ button opens a new window ‘Z/IP Unsolicited Destination’.  Pressing the “Start/Stop” button will update the unsolicited destination address on the Z/IP Gateway and restart an unsolicited listener in the PC Controller for a selected port.
 
 <p align="center">
-  <img src="images/images-031.png" width="75%"><br>
+  <img src="images/images-031.png"><br>
   <em>Figure 31. Unsolicited Destination View
 </em>
 </p>
@@ -617,7 +617,7 @@ Button “Apply” triggers the “Unsolicited address” view from text input t
 The Associations view has a Nodes List View, Node Information View, and Association Actions View. It is used to set up associations between nodes.
 
 <p align="center">
-  <img src="images/images-032.png" width="75%"><br>
+  <img src="images/images-032.png"><br>
   <em>Figure 32. Associations View
 </em>
 </p>
@@ -644,7 +644,7 @@ The **Command Class view** uses to send a specified command class to a selected 
 The view of Command Classes can be displayed in a separate window when the Floating View is checked.
 
 <p align="center">
-  <img src="images/images-033.png" width="75%"><br>
+  <img src="images/images-033.png"><br>
   <em>Figure 33. Command Classes View
 </em>
 </p>
@@ -696,7 +696,7 @@ The Select Command view used to show and select all available commands with info
 * List of Command classes and commands (on the left)
 * Information about a selected command (on the right)
 <p align="center">
-  <img src="images/images-034.png" width="75%"><br>
+  <img src="images/images-034.png"><br>
   <em>Figure 34. Select Command View
 </em>
 </p>
@@ -712,7 +712,7 @@ Table 14. Select Command View Items
 The **Predefined Commands Manager** is an additional tool view to create, edit and send sets of predefined commands. A double-click on an item automatically inserts data into Send Data control and fills the selected command the Command Classes view. At the bottom of the view is an info box - displays parsed data of a selected item.
 
 <p align="center">
-  <img src="images/images-035.png" width="75%"><br>
+  <img src="images/images-035.png"><br>
   <em>Figure 35. Predefined Commands Manager
 </em>
 </p>
@@ -733,7 +733,7 @@ Table 15.Predefined Commands View Items
 | **Info box** | Displays parsed data of selected item |
 
 <p align="center">
-  <img src="images/images-036.png" width="75%"><br>
+  <img src="images/images-036.png"><br>
   <em>Figure 36. Recent Commands View
 </em>
 </p>
@@ -743,7 +743,7 @@ Table 15.Predefined Commands View Items
 Setup Route View allows assigning or deleting routes between nodes.
 
 <p align="center">
-  <img src="images/images-037.png" width="75%"><br>
+  <img src="images/images-037.png"><br>
   <em>Figure 37. Setup Route View
 </em>
 </p>
@@ -773,7 +773,7 @@ Table 16. Setup Route View Items
 ERTT (Enhanced Reliability Test Tool) View allows configuring the test scenario and shows status of the test running.
 
 <p align="center">
-  <img src="images/images-038.png" width="75%"><br>
+  <img src="images/images-038.png"><br>
   <em>Figure 38. ERTT View
 </em>
 </p>
@@ -799,7 +799,7 @@ ERTT View itself consists of following items:
 Polling View allows enabling polling for all available nodes in the network.
 
 <p align="center">
-  <img src="images/images-039.png" width="75%"><br>
+  <img src="images/images-039.png"><br>
   <em>Figure 39. Polling View
 </em>
 </p>
@@ -818,7 +818,7 @@ Table 18. Polling View Items
 This view shows a graphical representation of the node network and access between.
 
 <p align="center">
-  <img src="images/images-040.png" width="75%"><br>
+  <img src="images/images-040.png"><br>
   <em>Figure 40. Topology Map
 </em>
 </p>
@@ -843,7 +843,7 @@ Node Type Colors is a list of node types with colors assigned for graphical repr
 The IMA Network view has a Network Actions View Nodes, Nodes View, IMA Details View, and Network Layout Properties View. Installation and Maintenance Application (IMA) is designed to perform analysis of network health.
 
 <p align="center">
-  <img src="images/images-041.png" width="75%"><br>
+  <img src="images/images-041.png"><br>
   <em>Figure 41. IMA Network View
 </em>
 </p>
@@ -874,13 +874,13 @@ Table 21. IMA Details View Items
 | **Legend** | Opens a popup window with information about the measurements. See Figure 43. |
 
 <p align="center">
-  <img src="images/images-042.png" width="75%"><br>
+  <img src="images/images-042.png"><br>
   <em>Figure 42. IMA Network Health Status Description (Details)
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-043.png" width="75%"><br>
+  <img src="images/images-043.png"><br>
   <em>Figure 43. IMA Network Health Value Description (Legend)
 </em>
 </p>
@@ -888,7 +888,7 @@ Table 21. IMA Details View Items
 The *Network Layout Properties View* allows changing the view of the Nodes, its scale, and background.
 
 <p align="center">
-  <img src="images/images-044.png" width="75%"><br>
+  <img src="images/images-044.png"><br>
   <em>Figure 44. IMA Nodes View Description (Legend)
 </em>
 </p>
@@ -909,7 +909,7 @@ Table 22. IMA Nodes View Items
 **S0 Tab** to use Security S0 encrypt algorithms
 
 <p align="center">
-  <img src="images/images-045.png" width="75%"><br>
+  <img src="images/images-045.png"><br>
   <em>Figure 45. Encrypt/Decrypt View S0 Tab
 </em>
 </p>
@@ -925,7 +925,7 @@ Table 23. Encrypt/Decrypt S0 View Items
 **S2 Tab** to use Security S2 encrypt algorithms
 
 <p align="center">
-  <img src="images/images-046.png" width="75%"><br>
+  <img src="images/images-046.png"><br>
   <em>Figure 46. Encrypt/Decrypt View S2 Tab
 </em>
 </p>
@@ -942,7 +942,7 @@ Table 24. Encrypt/Decrypt S2 View Items
 **Firmware Update (Over the Air) View** provides functionality to update devices over the air.
 
 <p align="center">
-  <img src="images/images-047.png" width="75%"><br>
+  <img src="images/images-047.png"><br>
   <em>Figure 47. Firmware Update (OTA) View
 </em>
 </p>
@@ -969,7 +969,7 @@ Table 25. Firmware Update OTA View Items
 **Firmware Update (Over the Wire) View** provides functionality to update devices that are connected to the PC. It opens a file dialog window to choose the update file.
 
 <p align="center">
-  <img src="images/images-048.png" width="75%"><br>
+  <img src="images/images-048.png"><br>
   <em>Figure 48. File Dialog View
 </em>
 </p>
@@ -979,7 +979,7 @@ Table 25. Firmware Update OTA View Items
 **NVM (Non-volatile Memory) Backup/Restore View** provides functionality to save and upload non- volatile memory content of the device.
 
 <p align="center">
-  <img src="images/images-049.png" width="75%"><br>
+  <img src="images/images-049.png"><br>
   <em>Figure 49. NVM Backup/Restore View
 </em>
 </p>
@@ -998,7 +998,7 @@ Table 26. NVM Backup/Restore View Items
 **Configuration Parameters View** to manage node settings using the Configuration Command Class for selected Node from the list in case of supported command class.
 
 <p align="center">
-  <img src="images/images-050.png" width="75%"><br>
+  <img src="images/images-050.png"><br>
   <em>Figure 50. Configuration Parameters View
 </em>
 </p>
@@ -1015,13 +1015,13 @@ Table 27. Configuration Parameters View Items
 **Smart Start View** contains a provisioning list of DSKs provided by the PC Controller and enables managing it.
 
 <p align="center">
-  <img src="images/images-051.png" width="75%"><br>
+  <img src="images/images-051.png"><br>
   <em>Figure 51. Smart Start View
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-052.png" width="75%"><br>
+  <img src="images/images-052.png"><br>
   <em>Figure 52. Z/IP Controller Connected Smart Start View
 </em>
 </p>
@@ -1043,7 +1043,7 @@ Table 28. Smart Start View Items
 | **Remove All** | Clears the provisioning list. |
 
 <p align="center">
-  <img src="images/images-053.png" width="75%"><br>
+  <img src="images/images-053.png"><br>
   <em>Figure 53. Scan DSK View
 </em>
 </p>
@@ -1055,7 +1055,7 @@ The “Scan DSK” dialogue gives the opportunity to enter new DSK values from r
 **Set Node Information View** allows to change PC Controller list of command classes for node information, setup device options and Z-Wave Plus Info Report.
 
 <p align="center">
-  <img src="images/images-054.png" width="75%"><br>
+  <img src="images/images-054.png"><br>
   <em>Figure 54. Set Node Info View
 </em>
 </p>
@@ -1080,7 +1080,7 @@ Table 29. Set Node Info View Items
 **Transmit Settings View** provides functionality to adjust the TX power on Z-Wave 700 and above Controller devices.
 
 <p align="center">
-  <img src="images/images-055.png" width="75%"><br>
+  <img src="images/images-055.png"><br>
   <em>Figure 55. Transmit Settings View
 </em>
 </p>
@@ -1101,7 +1101,7 @@ Table 30. Transmit Settings View Items
 Displays and clears Tx Timers and collected statistics by Z-Wave protocol.
 
 <p align="center">
-  <img src="images/images-056.png" width="75%"><br>
+  <img src="images/images-056.png"><br>
   <em>Figure 56. Network Statistics View
 </em>
 </p>
@@ -1234,7 +1234,7 @@ The Default Inclusion process in Add Node command combines inside protocol inclu
 >Note: For the correct behavior of Z/IP Gateway as SIS in network and for support of the Inclusion controller command class, set up unsolicited destination. For more information, see Section 3.2.4.
 
 <p align="center">
-  <img src="images/images-057.png" width="75%"><br>
+  <img src="images/images-057.png"><br>
   <em>Figure 57. Popup Message After Pressing 'Add' Button
 </em>
 </p>
@@ -1242,7 +1242,7 @@ The Default Inclusion process in Add Node command combines inside protocol inclu
 A secure S2 node asks for network keys during inclusion. The PC Controller application shows the following dialog:
 
 <p align="center">
-  <img src="images/images-058.png" width="75%"><br>
+  <img src="images/images-058.png"><br>
   <em>Figure 58. Network Keys Request
 </em>
 </p>
@@ -1252,7 +1252,7 @@ The secure inclusion flow will be cancelled if the user presses the Cancel butto
 The Device-Specific Key (DSK) may be required during a secure S2 node inclusion. The PC Controller application shows the next dialog where the user may input text as decimal or hex value using check box or scan it from a QR Code – button “QR Code”:
 
 <p align="center">
-  <img src="images/images-059.png" width="75%"><br>
+  <img src="images/images-059.png"><br>
   <em>Figure 59. Enter DSK Dialog
 </em>
 </p>
@@ -1268,7 +1268,7 @@ It is not possible to add nodes to the Z-Wave network.
 The process of inclusion a Multichannel node is the same as for other nodes. When adding the node with supported command class, Multi Channel PC Controller will additionally ask End Points to list and indicate the capability for each.
 
 <p align="center">
-  <img src="images/images-060.png" width="75%"><br>
+  <img src="images/images-060.png"><br>
   <em>Figure 60. Multi Channel Node with End Points View
 </em>
 </p>
@@ -1280,7 +1280,7 @@ The process of inclusion a Multichannel node is the same as for other nodes. Whe
 To remove a node from the Z-Wave network, select the node in the node list and activate the button ‘Remove’. After activating the button, the Status popup message will display ‘Press shortly the pushbutton on the node to be excluded from the network’. If this operation was completed successfully, the node and its information will be removed from the node list. The PC-based Controller reduces the RF output power during the exclusion process, which can cause range problems because it is static, i.e., located in a fixed position. It is, therefore, recommended one use a portable controller as primary to remove a node when having range problems.
 
 <p align="center">
-  <img src="images/images-061.png" width="75%"><br>
+  <img src="images/images-061.png"><br>
   <em>Figure 61. Popup Message After Pressing 'Remove' Button
 </em>
 </p>
@@ -1338,7 +1338,7 @@ It is possible to assign a SIS network role to the selected controller by sendin
 It is possible to set only one SIS in the network. If trying to set more than one SIS, the PC Controller will show the following warning.
 
 <p align="center">
-  <img src="images/images-062.png" width="75%"><br>
+  <img src="images/images-062.png"><br>
   <em>Figure 62. Set SIS Warning Message
 </em>
 </p>
@@ -1402,7 +1402,7 @@ To roll Singlecast Pre-Agreed Nonce entry for selected node.
 The controller can change the security scheme for communication with a selected node.
 
 <p align="center">
-  <img src="images/images-063.png" width="75%"><br>
+  <img src="images/images-063.png"><br>
   <em>Figure 63. Select Security Scheme Dialog
 </em>
 </p>
@@ -1540,7 +1540,7 @@ Example 1: The user wants to substitute the KEX Report (Echo) with the KEX Repor
 KEX Report (Echo) test frame should be configured on the including controller. The following screenshot shows all necessary properties that should be set.
 
 <p align="center">
-  <img src="images/images-064.png" width="75%"><br>
+  <img src="images/images-064.png"><br>
   <em>Figure 64. Test Frame Configuration for Example 1
 </em>
 </p>
@@ -1549,7 +1549,7 @@ Example 2: The user wants to substitute the “Network Key Verify S2 Unauthentic
 
 The Network Key Verify test frame should be configured on the joining controller. The following screenshot shows all necessary properties that should be set.
 <p align="center">
-  <img src="images/images-065.png" width="75%"><br>
+  <img src="images/images-065.png"><br>
   <em>Figure 65. Test Frame Configuration for Example 2
 </em>
 </p>
@@ -1702,7 +1702,7 @@ Example of the S2 encapsulated message decryption using the temporary key:
 After including node PC Controller displays last used temporary key at the Security Settings view:
 
 <p align="center">
-  <img src="images/images-066.png" width="75%"><br>
+  <img src="images/images-066.png"><br>
   <em>Figure 66. Last Used Temp Key
 </em>
 </p>
@@ -1712,7 +1712,7 @@ Choose S2 Message encapsulation frame from the Z-Wave PC Zniffer:
 Fill all fields in the S2 Encrypt/Decrypt tab
 
 <p align="center">
-  <img src="images/images-067.png" width="75%"><br>
+  <img src="images/images-067.png"><br>
   <em>Figure 67. S2 Message Encapsulation Frame
 </em>
 </p>
@@ -1729,7 +1729,7 @@ Fill all fields in the S2 Encrypt/Decrypt tab
 * Encrypted message - 9F 03 6D 01 12 41 73 35 2F 2C 32 B0 3E 93 84 EC 37 C7 85 1C 02 40 9B B4 52 12 38 43 76 3F A4 13 0B 68 DD 9E (look in the hex data of the selected frame, starting from 9F 03 to end of frame without checksum bytes. Selected frame has 2 bytes checksum).
 
 <p align="center">
-  <img src="images/images-068.png" width="75%"><br>
+  <img src="images/images-068.png"><br>
   <em>Figure 68. S2 Message Encapsulation Frame Hex Data
 </em>
 </p>
@@ -1739,7 +1739,7 @@ Then, enter a message to the corresponding field and click ‘Decrypt’.
 Original message command - 9F 06 01 02 01 81
 
 <p align="center">
-  <img src="images/images-069.png" width="75%"><br>
+  <img src="images/images-069.png"><br>
   <em>Figure 69. S2 Message Encapsulation Frame Decrypt
 </em>
 </p>
@@ -1788,7 +1788,7 @@ Smart Start contains a Device-Specific Key (DSK) list – the Provisioning List.
 During inclusion with Security S2, the PC Controller selects the required key. In case of successful security inclusion, the used item from the list will be marked with an included Node ID and never used again until the device is reset or removed from the network. Items can be removed from the list, but if the selected DSK corresponds to the added node, the user will be notified that device will stay in the network and needs to be removed manually by the next popup:
 
 <p align="center">
-  <img src="images/images-070.png" width="75%"><br>
+  <img src="images/images-070.png"><br>
   <em>Figure 70. Provisioning List Item Delete Popup
 </em>
 </p>
@@ -1796,7 +1796,7 @@ During inclusion with Security S2, the PC Controller selects the required key. I
 The PC Controller reacts on the device reset event, removes the node from nodes list, and drops the link with the current DSK in the provisioning list. Users may choose whether to delete the item from the list or not:
 
 <p align="center">
-  <img src="images/images-071.png" width="75%"><br>
+  <img src="images/images-071.png"><br>
   <em>Figure 71. Smart Start Added Device Locally Reset Popup
 </em>
 </p>
@@ -1808,7 +1808,7 @@ The PC Controller makes it possible to generate the Node Information frame and s
 Lists of supported and securely supported classes will be applied automatically according with security settings. Apply settings possible only connected device doesn’t included in any network.
 
 <p align="center">
-  <img src="images/images-072.png" width="75%"><br>
+  <img src="images/images-072.png"><br>
   <em>Figure 72. Set Node Information view
 </em>
 </p>
@@ -1816,13 +1816,13 @@ Lists of supported and securely supported classes will be applied automatically 
 Application Node Info contains lists of command classes and Device Node Info fields which can be selected from appropriate drop-down lists:
 
 <p align="center">
-  <img src="images/images-073.png" width="75%"><br>
+  <img src="images/images-073.png"><br>
   <em>Figure 73. Device options
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-074.png" width="75%"><br>
+  <img src="images/images-074.png"><br>
   <em>Figure 74. Generic options
 </em>
 </p>
@@ -1830,19 +1830,19 @@ Application Node Info contains lists of command classes and Device Node Info fie
 The Z-wave Plus Info Report section allows setup reports for Z-wave Plus Info Command Class requests which are used to differentiate between Z-wave Plus, Z-Wave for P and Z-wave devices.
 
 <p align="center">
-  <img src="images/images-075.png" width="75%"><br>
+  <img src="images/images-075.png"><br>
   <em>Figure 75. Specific options
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-076.png" width="75%"><br>
+  <img src="images/images-076.png"><br>
   <em>Figure 76. Role Types
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-077.png" width="75%"><br>
+  <img src="images/images-077.png"><br>
   <em>Figure 77. Node Types
 </em>
 </p>
@@ -1856,7 +1856,7 @@ The Transmit power and RF Region settings can be configured through Serial API b
 **Measured (dBm)** - The output power measured from the antenna when NormalTxPower is set to 0 dBm. The power level is in deci dBm, for example 1 dBm output power will be 10 in Measured0dBmPower and -2 dBm will be -20 in Measured0dBmPower.
 
 <p align="center">
-  <img src="images/images-078.png" width="75%"><br>
+  <img src="images/images-078.png"><br>
   <em>Figure 78. Transmit Settings Tx Power Level
 </em>
 </p>
@@ -1866,7 +1866,7 @@ Since an application can be included both as a Z-Wave node and a Z-Wave LR node,
 The RF Region setting can be configured through select Region from list box:
 
 <p align="center">
-  <img src="images/images-079.png" width="75%"><br>
+  <img src="images/images-079.png"><br>
   <em>Figure 79. Select Max LR Tx Power
 </em>
 </p>
@@ -1874,13 +1874,13 @@ The RF Region setting can be configured through select Region from list box:
 For ‘US_LR’ set region is possible to change Channels:
 
 <p align="center">
-  <img src="images/images-080.png" width="75%"><br>
+  <img src="images/images-080.png"><br>
   <em>Figure 80. Select RF Region setting
 </em>
 </p>
 
 <p align="center">
-  <img src="images/images-081.png" width="75%"><br>
+  <img src="images/images-081.png"><br>
   <em>Figure 81. Select LR Channel
 </em>
 </p>
@@ -1888,7 +1888,7 @@ For ‘US_LR’ set region is possible to change Channels:
 DCDC Configuration automatically detects on the application start and can be changed to one of the next values:
 
 <p align="center">
-  <img src="images/images-082.png" width="75%"><br>
+  <img src="images/images-082.png"><br>
   <em>Figure 82. Select DCDC Mode
 </em>
 </p>
